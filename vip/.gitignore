@@ -1,0 +1,23 @@
+# Unity-generated directories
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Generated IDE files
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+/.vs/
+/.idea/
+
+# macOS metadata
+.DS_Store
+._*
